@@ -2,7 +2,8 @@
 
 **Marketing Web Developer.** I build marketing websites on **Astro and Next.js** with a headless CMS, then connect them to the CRM, customer data, analytics, email automation, and ad tools a business already uses, so leads, orders, and campaign data flow without manual exports.
 
-**Open to:** client projects, front-end and marketing web developer roles
+**Open to:** client projects, front-end and marketing web developer roles.
+
 [Website](https://www.michellevision.com) · [Services](https://www.michellevision.com/services) · [Platform guide](https://www.michellevision.com/platforms) · [Case studies](https://www.michellevision.com/cases) · [Start a project](https://www.michellevision.com/contact?stream=consultation)
 
 ---
