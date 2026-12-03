@@ -42,4 +42,4 @@ Answering a set of business questions against a retail database using joins, CTE
 - LinkedIn: [linkedin.com/in/michelleluyenga]
 - Email: [michelle1engineer@gmail.com]
 
-Open to entry-level Data Analyst,Investment Analyst, Sales Analyst, Business Analyst,BI Analyst roles onsite,hybrid or remote.
+Open to Data Analyst, Investment Analyst, Sales Analyst, Business Analyst, BI Analyst roles onsite, hybrid or remote.
