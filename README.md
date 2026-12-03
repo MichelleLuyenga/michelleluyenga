@@ -34,7 +34,7 @@ Answering a set of business questions against a retail database using joins, CTE
 ---
 
 ## 📜 Certifications
-- Google Data Analytics Certificate ~ [planned]
+- Microsoft Certified: Power BI Data Analyst Associate ~ [planned]
 
 ---
 
