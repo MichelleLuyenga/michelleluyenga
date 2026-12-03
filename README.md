@@ -1,73 +1,55 @@
-# Hi, I'm Michelle Sadsad Luyenga
+# Hi, I'm Michelle Sadsad Luyenga 👋
 
-**Marketing Web Developer.** I build marketing websites on **Astro and Next.js** with a headless CMS, then connect them to the CRM, customer data, analytics, email automation, and ad tools a business already uses, so leads, orders, and campaign data flow without manual exports.
+**Data Analytics Portfolio** | SQL · Excel · Power BI
+Dar es Salaam, Tanzania  🇹🇿 
 
-**Open to:** client projects, front-end and marketing web developer roles.
+I build end-to-end analytics projects: start with a business question,
+work with real and imperfect data, and finish with a written
+recommendation — not just a chart.
 
-[Website](https://www.michellevision.com) · [Services](https://www.michellevision.com/services) · [Platform guide](https://www.michellevision.com/platforms) · [Case studies](https://www.michellevision.com/cases) · [Start a project](https://www.michellevision.com/contact?stream=consultation)
+Background: BSc in Information Technology. Particular interest in finance and investment analytics.
 
 ---
 
-## What I do
-
-- **Build fast marketing sites:** performance-first Astro or Next.js builds with a planned analytics event schema and consent-aware tracking.
-- **Go headless:** connect Sanity to a fast front end, so editors keep the dashboard they know.
-- **Migrate legacy sites:** content and data migration, plus URL redirects that protect search rankings.
-- **Connect the marketing stack:** e-commerce, CMS, CRM, analytics, marketing automation, advertising, and workflow tools wired into one system.
-- **Build internal dashboards:** secure, role-based views that pull data from CRMs, ERPs, and BI tools.
-
-## Platforms
-
-| Layer | How I use it |
-| --- | --- |
-| **Astro** | Content-heavy marketing sites and blogs where speed and SEO matter most |
-| **Next.js** | Online stores, personalized pages, and app-like experiences |
-
-Not sure which fits? Read the [platform guide](https://www.michellevision.com/platforms).
-
-## Integrations
+## 🔧 Tools
 
 | Area | Tools |
-| --- | --- |
-| E-commerce | Shopify, Stripe |
-| CMS | Sanity |
-| CDP | Segment |
-| CRM | HubSpot |
-| Analytics | GA4, Google Tag Manager, Looker Studio |
-| Marketing automation | HubSpot Marketing, Mailchimp |
-| Advertising | Google Ads, Meta Conversions API |
-| Workflow | Make, Zapier |
+|---|---|
+| Querying | SQL (SQLite, PostgreSQL basics) |
+| Spreadsheets | Excel — Pivot Tables, XLOOKUP, SUMIFS, dashboards |
+| Visualization | Power BI |
+| Programming | Python — pandas, numpy (learning) |
+| Workflow | Git, GitHub, Jupyter |
 
-## Core tech
+---
 
-![Astro](https://img.shields.io/badge/Astro-0D0E11?style=for-the-badge&logo=astro&logoColor=C9A96E)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+## 📁 Projects
 
-## Portfolio case studies
+### 📊 [Portfolio Risk & Performance Dashboard](link)
+10-asset portfolio vs. benchmark over 5 years. Return, volatility,
+maximum drawdown, Sharpe ratio, correlation, and concentration risk,
+ending with a written recommendation.
+`SQL` `Excel` `Power BI` — *in progress*
 
-Two case studies show how I approach the work. They are portfolio pieces, not client engagements, so they describe goals and process rather than measured results.
+### 🧹 [Data Cleaning Project](link)
+Cleaning a genuinely messy public dataset. Documents every correction,
+assumption, and excluded record.
+`Python (pandas)` `Excel` — *planned*
 
-- **Legacy CMS to headless Astro:** audit, data migration, and redirect planning.
-- **Unified company dashboard:** webhook and API connectors linking CRM, ERP, and BI tools into one view.
+### 🔎 [SQL Business Investigation](link)
+Answering a set of business questions against a retail database using
+joins, CTEs, and window functions, with a short written summary.
+`SQL` — *planned*
 
-My own site, michellevision.com, is built on Astro with technical SEO, GA4, and form handling.
+---
 
-## In progress: three sample builds (target: Q1 2027)
+## 📜 Certifications
+- Google Data Analytics Certificate — [planned]
 
-One shared MarTech setup (GA4 events and UTM rules, CRM-synced forms, and an automation workflow) built on each sample so the results can be compared:
+---
 
-- **Astro with Sanity CMS:** lead-generation marketing site and blog
-- **Next.js with Shopify Storefront:** storefront with GA4 ecommerce events
+## 📫 Contact
+- LinkedIn: [linkedin.com/in/michelleluyenga]
+- Email: [michelle1engineer@gmail.com]
 
-Follow along on the [case studies page](https://www.michellevision.com/cases). Source for each sample will be published in this profile as it launches.
-
-
-## Work with me
-
-- Packages and add-on modules: [michellevision.com/services](https://www.michellevision.com/services)
-- Scope a project: [michellevision.com/contact](https://www.michellevision.com/contact?stream=consultation)
-- Hiring? Email me: michelle1engineer@gmail.com 
-- LinkedIn: [linkedin.com/in/michelleluyenga](https://www.linkedin.com/in/michelleluyenga)
+Open to entry-level Data Analyst,Investment Analyst, Sales Analyst, Business Analyst,BI Analyst roles — onsite,hybrid or remote.
