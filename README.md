@@ -40,6 +40,6 @@ Answering a set of business questions against a retail database using joins, CTE
 
 ## 📫 Contact
 - LinkedIn: [www.linkedin.com/in/michelleluyenga]
-- Email: [michelle.luyenga@gmail.com]
+- Email: [michelle1engineer@gmail.com]
 
 Open to Data Analyst, Investment Analyst, Sales Analyst, Business Analyst, BI Analyst roles onsite, hybrid or remote.
