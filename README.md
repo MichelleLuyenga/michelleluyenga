@@ -17,7 +17,7 @@ SQL-first analyst building a portfolio around commerce economics: merchant reven
 
 ## Featured Projects
 
-### [Merchant Performance & Revenue Analytics](https://github.com/YOUR_USERNAME/merchant-revenue-analytics)
+### [Merchant Performance & Revenue Analytics](https://github.com/michelleluyenga/merchant-revenue-analytics)
 Pure-SQL analytics project on a simulated payments platform (50 merchants, 571 transactions, $391k GPV).
 
 - Built 9 query suites covering monthly GPV & net take rate, channel economics, event-based churn, top-merchant concentration, risk/leakage flags, cohort retention, and RFM segmentation.
