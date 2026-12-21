@@ -1,45 +1,47 @@
-# Hi, I'm Michelle Sadsad Luyenga 👋
+# Michelle Sadsad Luyenga
 
-**Data Analytics Portfolio** | SQL · Excel · Power BI | Dar es Salaam, Tanzania  🇹🇿 
+**Junior Data Analyst — Sales, Commerce, & Payments Analytics**
 
-I build end-to-end analytics projects: start with a business question,work with real and imperfect data, and finish with a written recommendation not just a chart.
-
-Background: BSc in Information Technology. Particular interest in finance and investment analytics.
+SQL-first analyst building a portfolio around commerce economics: merchant revenue, sales performance, conversion funnels, retention, pricing/margin, and data quality. I turn business questions into reproducible PostgreSQL analysis, document assumptions, and report the numbers that drive decisions.
 
 ---
 
-## 🔧 Tools
+## Core Stack
 
-| Area | Tools |
-|---|---|
-| Querying | SQL (SQLite, PostgreSQL basics) |
-| Spreadsheets | Excel - Pivot Tables, XLOOKUP, SUMIFS, dashboards |
-| Visualization | Power BI |
-| Programming | Python - pandas, numpy (learning) |
-| Workflow | Git, GitHub, Jupyter |
+- **SQL:** PostgreSQL — CTEs, window functions, `FILTER`, conditional aggregation, cohort/RFM queries
+- **Analytics:** revenue & take-rate analysis, churn, Pareto concentration, segmentation, funnel metrics
+- **Data quality:** assertions, constraint design, reproducible seed data
+- **Tools:** Git / GitHub, VS Code, Neon Postgres
 
 ---
 
-## 📁 Projects
+## Featured Projects
 
-### 📊 [Portfolio Risk & Performance Dashboard](link)
-10-asset portfolio vs. benchmark over 5 years. Return, volatility, maximum drawdown, Sharpe ratio, correlation, and concentration risk, ending with a written recommendation. `SQL` `Excel` `Power BI` ~ *in progress*
+### [Merchant Performance & Revenue Analytics](https://github.com/YOUR_USERNAME/merchant-revenue-analytics)
+Pure-SQL analytics project on a simulated payments platform (50 merchants, 571 transactions, $391k GPV).
 
-### 🧹 [Data Cleaning Project](link)
-Cleaning a genuinely messy public dataset. Documents every correction, assumption, and excluded record. `Python (pandas)` `Excel` ~ *planned*
+- Built 9 query suites covering monthly GPV & net take rate, channel economics, event-based churn, top-merchant concentration, risk/leakage flags, cohort retention, and RFM segmentation.
+- Added 10 data-quality assertions; all pass with 0 violations.
+- Key findings: **9.89% volume leakage** from refunds/chargebacks; **64.3% of volume concentrated in top 20 merchants**; **$138k (35.3% GPV)** exposed across 21 flagged risk accounts.
+- Tech: PostgreSQL, SQL, CTEs, window functions, `generate_series`, reproducible seed data.
 
-### 🔎 [SQL Business Investigation](link)
-Answering a set of business questions against a retail database using joins, CTEs, and window functions, with a short written summary. `SQL` ~ *planned*
-
----
-
-## 📜 Certifications
-- Microsoft Certified: Power BI Data Analyst Associate ~ [planned]
+**Currently building:** E-commerce Funnel & Conversion Analytics (SQL) — visit → product view → cart → checkout → purchase drop-off, channel conversion, discount impact.
 
 ---
 
-## 📫 Contact
-- LinkedIn: [www.linkedin.com/in/michelleluyenga]
-- Email: [michelle1engineer@gmail.com]
+## How I Work
 
-Open to Data Analyst, Investment Analyst, Sales Analyst, Business Analyst, BI Analyst roles onsite, hybrid or remote.
+1. Start from the business question, not the table.
+2. Define metrics explicitly (e.g., GPV vs commission revenue; lifetime churn vs monthly churn).
+3. Validate data before analysis — constraints and quality checks first.
+4. Document assumptions and limitations in the README.
+5. Export results as CSVs so reviewers can verify without running the database.
+
+---
+
+## Open To
+
+Junior Data Analyst · Sales Analyst · Commerce Analyst · Reporting Analyst · Operations Analyst (remote)
+
+- **Email:** michelle1engineer@gmail.com
+- **LinkedIn:** [linkedin.com/in/michelleluyenga](https://linkedin.com/in/michelleluyenga)
