@@ -25,7 +25,7 @@ Pure-SQL analytics project on a simulated payments platform (50 merchants, 571 t
 - Key findings: **9.89% volume leakage** from refunds/chargebacks; **64.3% of volume concentrated in top 20 merchants**; **$138k (35.3% GPV)** exposed across 21 flagged risk accounts.
 - Tech: PostgreSQL, SQL, CTEs, window functions, `generate_series`, reproducible seed data.
 
-### [Sales Performance & Quota Attainment Analytics](https://github.com/michelleluyenga/sales-performance-analytics)
+### [Sales Performance & Quota Attainment Analytics](https://github.com/michelleluyenga/sales-performance-analytics)  [ONGOING]
 Pure-SQL sales analytics on a 6-table schema (reps, customers, products, orders, targets, order items).
 
 - Monthly net sales/MoM growth, rep quota attainment (monthly + YTD), regional mix, discount impact, category Pareto, and return/cancellation analysis.
