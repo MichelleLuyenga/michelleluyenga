@@ -25,16 +25,21 @@ Pure-SQL analytics project on a simulated payments platform (50 merchants, 571 t
 - Key findings: **9.89% volume leakage** from refunds/chargebacks; **64.3% of volume concentrated in top 20 merchants**; **$138k (35.3% GPV)** exposed across 21 flagged risk accounts.
 - Tech: PostgreSQL, SQL, CTEs, window functions, `generate_series`, reproducible seed data.
 
-### [Sales Performance & Quota Attainment Analytics](https://github.com/michelleluyenga/sales-performance-analytics)  [ONGOING]
-Pure-SQL sales analytics on a 6-table schema (reps, customers, products, orders, targets, order items).
+### [Sales Performance Analytics — Olist E-Commerce](https://github.com/[username]/sales-performance-analytics)
+Pure-SQL analytics on the real Olist Brazilian E-Commerce dataset (~99K orders,
+~112K items, 2016–2018) in PostgreSQL.
 
-- Monthly net sales/MoM growth, rep quota attainment (monthly + YTD), regional mix, discount impact, category Pareto, and return/cancellation analysis.
-- Data-quality checks cover orphans, invalid discounts, and completed orders without items.
-- Key findings: [insert 2–3 real numbers once run].
-- Tech: PostgreSQL, CTEs, window functions, `FILTER`, conditional aggregation.
-
-**Currently building:** E-commerce Funnel & Conversion Analytics (SQL) — visit → product view → cart → checkout → purchase drop-off, channel conversion, discount impact.
-
+- Modeled a 9-table schema, loaded via `psql \copy`, and ran 18 data-quality
+  assertions (12 pass with 0 violations; 6 documented dataset quirks handled in SQL).
+- 10 analyses covering monthly GMV/MoM, category Pareto, top-20 products, RFM on
+  `customer_unique_id`, cohort retention, delivery-vs-review impact, seller
+  scorecard, and payment mix.
+- Key findings: **$15.42M GMV** across **96,470 delivered orders** ($159.83 AOV);
+  **Nov 2017 peak $1.15M (+53.54% MoM)**; **3.00% repeat-customer rate**
+  (2,801/93,358); **91.89% on-time delivery**; **4–7 day delays cut avg review
+  score from 4.29 → 2.32** and raise ≤2★ reviews from **9.19% → 61.25%**.
+- Tech: PostgreSQL, CTEs, window functions, `FILTER`, `generate_series`.
+  
 ---
 
 ## How I Work
