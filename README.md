@@ -17,14 +17,6 @@ SQL-first analyst building a portfolio around commerce economics: merchant reven
 
 ## Featured Projects
 
-### [Merchant Performance & Revenue Analytics](https://github.com/michelleluyenga/merchant-revenue-analytics)
-Pure-SQL analytics project on a simulated payments platform (50 merchants, 571 transactions, $391k GPV).
-
-- Built 9 query suites covering monthly GPV & net take rate, channel economics, event-based churn, top-merchant concentration, risk/leakage flags, cohort retention, and RFM segmentation.
-- Added 10 data-quality assertions; all pass with 0 violations.
-- Key findings: **9.89% volume leakage** from refunds/chargebacks; **64.3% of volume concentrated in top 20 merchants**; **$138k (35.3% GPV)** exposed across 21 flagged risk accounts.
-- Tech: PostgreSQL, SQL, CTEs, window functions, `generate_series`, reproducible seed data.
-
 ### [Sales Performance Analytics Olist E-Commerce](https://github.com/michelleluyenga/sales-performance-analytics)
 Pure-SQL analytics on the real Olist Brazilian E-Commerce dataset (~99K orders,
 ~112K items, 2016–2018) in PostgreSQL.
@@ -39,7 +31,15 @@ Pure-SQL analytics on the real Olist Brazilian E-Commerce dataset (~99K orders,
   (2,801/93,358); **91.89% on-time delivery**; **4–7 day delays cut avg review
   score from 4.29 → 2.32** and raise ≤2★ reviews from **9.19% → 61.25%**.
 - Tech: PostgreSQL, CTEs, window functions, `FILTER`, `generate_series`.
-  
+
+### [Merchant Performance & Revenue Analytics](https://github.com/michelleluyenga/merchant-revenue-analytics)
+Pure-SQL analytics project on a simulated payments platform (50 merchants, 571 transactions, $391k GPV).
+
+- Built 9 query suites covering monthly GPV & net take rate, channel economics, event-based churn, top-merchant concentration, risk/leakage flags, cohort retention, and RFM segmentation.
+- Added 10 data-quality assertions; all pass with 0 violations.
+- Key findings: **9.89% volume leakage** from refunds/chargebacks; **64.3% of volume concentrated in top 20 merchants**; **$138k (35.3% GPV)** exposed across 21 flagged risk accounts.
+- Tech: PostgreSQL, SQL, CTEs, window functions, `generate_series`, reproducible seed data.
+
 ---
 
 ## How I Work
