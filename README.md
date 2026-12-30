@@ -10,7 +10,7 @@ I build clean SQL data models and interactive dashboards focused on commerce, re
 - **Analytics:** revenue & take-rate analysis, churn, Pareto concentration, segmentation, funnel metrics
 - **Data quality:** assertions, constraint design, reproducible seed data
 - **BI & Visualization** Power BI, Tableau, Looker Studio, Custom Dashboard
-- **Tools:** Git / GitHub, VS Code, Neon Postgres
+- **Tools:** Excel / Spreadsheet, Git / GitHub, VS Code, Neon Postgres
 
 ---
 
