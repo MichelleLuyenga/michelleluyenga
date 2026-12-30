@@ -1,8 +1,6 @@
-# Michelle Sadsad Luyenga
+# Hi, I'm Michelle Sadsad Luyenga — Business Intelligence Analyst
 
-**Junior Data Analyst, Sales, Commerce, & Payments Analytics**
-
-SQL-first analyst building a portfolio around commerce economics: merchant revenue, sales performance, conversion funnels, retention, pricing/margin, and data quality. I turn business questions into reproducible PostgreSQL analysis, document assumptions, and report the numbers that drive decisions.
+I build clean SQL data models and interactive dashboards focused on commerce, revenue, operations, and merchant analytics.
 
 ---
 
