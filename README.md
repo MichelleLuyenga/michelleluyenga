@@ -52,7 +52,7 @@ Pure-SQL analytics project on a simulated payments platform (50 merchants, 571 t
 
 ## Open To
 
-Junior Data Analyst · Sales Analyst · Commerce Analyst · Reporting Analyst · Operations Analyst (remote)
+Remote Business Intelligence Analyst and Commercial Data Analyst roles globally.
 
 - **Email:** michelle1engineer@gmail.com
 - **LinkedIn:** [linkedin.com/in/michelleluyenga](https://linkedin.com/in/michelleluyenga)
