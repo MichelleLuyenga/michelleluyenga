@@ -6,9 +6,10 @@ I build clean SQL data models and interactive dashboards focused on commerce, re
 
 ## Core Stack
 
-- **SQL:** PostgreSQL CTEs, window functions, `FILTER`, conditional aggregation, cohort/RFM queries
+- **SQL:** PostgreSQL, MySQL, BigQuery CTEs, window functions, `FILTER`, conditional aggregation, cohort/RFM queries
 - **Analytics:** revenue & take-rate analysis, churn, Pareto concentration, segmentation, funnel metrics
 - **Data quality:** assertions, constraint design, reproducible seed data
+- **BI & Visualization** Power BI, Tableau, Looker Studio, Custom Dashboard
 - **Tools:** Git / GitHub, VS Code, Neon Postgres
 
 ---
