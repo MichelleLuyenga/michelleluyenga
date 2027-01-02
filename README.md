@@ -30,6 +30,7 @@ Pure-SQL analytics on the real Olist Brazilian E-Commerce dataset (~99K orders,
   (2,801/93,358); **91.89% on-time delivery**; **4–7 day delays cut avg review
   score from 4.29 → 2.32** and raise ≤2★ reviews from **9.19% → 61.25%**.
 - Tech: PostgreSQL, CTEs, window functions, `FILTER`, `generate_series`.
+- Built a 5-visual Power BI dashboard (GMV trend, delivery-vs-review impact, category Pareto, payment mix, KPI cards) and hosted a public version via [Power BI/PDF].
 
 ### [Merchant Performance & Revenue Analytics](https://github.com/michelleluyenga/merchant-revenue-analytics)
 Pure-SQL analytics project on a simulated payments platform (50 merchants, 571 transactions, $391k GPV).
